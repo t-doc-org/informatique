@@ -7,11 +7,22 @@
 
 # Oulipo - Outil d'analyse de texte
 
-Les textes ont été stockés dans les variables `texte1`, `texte2`, `texte3`,
+Sept textes ont été stockés dans les variables `texte1`, `texte2`, `texte3`,
 `texte4`, `texte5`, `texte6` et `texte7`.
 
 Les fonctions `suppression_accents(texte)`, `suppression_pontuation(texte)`,
-`suppression_caracteres_speciaux(texte)` et `analyse(texte, lettre)`.
+`suppression_caracteres_speciaux(texte)`, `suppression_chiffres(texte)` et
+`analyse(texte, lettre)` ont été définies ci-dessous.
+
+Pour chacun des textes:
+
+{.lower-alpha-paren}
+1.  Supprimez les accents, la ponctuation, les caractères spéciaux et les
+    chiffres en appelant les 4 fonctions correctement.
+2.  Affichez le texte "nettoyé" pour vous assurez que toutes les suppressions
+    ont été faites correctement.
+3.  Effectuez l'analyse de fréquences des lettres "e", "a", "t", "r", "u", "l",
+    "p", "f", "x" et "w" et complétez les valeurs dans le tableau.
 
 ```{exec} python
 :include: textes.py
@@ -86,11 +97,11 @@ def analyse(texte, lettre):
   f = n/total
   return round(f * 100, 2)
 
-# "Nettoyez" le texte en appelant les 3 fonctions de suppression (accents, ponctuation, ...)
+# "Nettoyez" le texte
 
-# Vérifier que le texte est "nettoyé"
+# Affichez le texte "nettoyé"
 
-# Effectuez les analyses de fréquences pour compléter le tableau
+# Effectuez l'analyse de fréquences
 ```
 
 ````{solution}
@@ -161,20 +172,29 @@ def analyse(texte, lettre):
   f = n/total
   return round(f * 100, 2)
 
-lettres = ["e", "a", "s", "i", "t", "n", "r", "u", "l", "o", "d", "m", "c", "p", "v", "q", "f", "g", "h", "b", "j", "x", "y", "z", "k", "w"]
-textes = [texte1, texte2, texte3, texte4, texte5, texte6, texte7]
+# "Nettoyez" le texte
+txt = texte1
+txt = txt.lower()
+txt = txt.replace(" ", "")
+txt = suppression_accents(txt)
+txt = suppression_pontuation(txt)
+txt = suppression_caracteres_speciaux(txt)
+txt = suppression_chiffres(txt)
 
-for i, texte in enumerate(textes):
-  txt = texte.lower()
-  txt = txt.replace(" ", "")
-  txt = suppression_accents(txt)
-  txt = suppression_pontuation(txt)
-  txt = suppression_caracteres_speciaux(txt)
-  txt = suppression_chiffres(txt)
-  resultat = ""
-  for l in lettres:
-    resultat += l + ": " + str(analyse(txt, l)) + " "
-  print("Texte", i + 1, ":", resultat)
+# Affichez le texte "nettoyé"
+print(txt)
+
+# Effectuez l'analyse de fréquences
+print(analyse(txt, "e"))
+print(analyse(txt, "a"))
+print(analyse(txt, "t"))
+print(analyse(txt, "r"))
+print(analyse(txt, "u"))
+print(analyse(txt, "l"))
+print(analyse(txt, "p"))
+print(analyse(txt, "f"))
+print(analyse(txt, "x"))
+print(analyse(txt, "w"))
 ```
 ````
 
