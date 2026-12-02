@@ -21,7 +21,7 @@ Pour chacun des textes:
     chiffres en appelant les 4 fonctions correctement.
 2.  Affichez le texte "nettoyé" pour vous assurez que toutes les suppressions
     ont été faites correctement.
-3.  Effectuez l'analyse de fréquences des lettres "e", "a", "t", "r", "u", "l",
+3.  Effectuez l'analyse de fréquence des lettres "e", "a", "t", "r", "u", "l",
     "p", "f", "x" et "w" et complétez les valeurs dans le tableau.
 
 ```{exec} python
@@ -101,7 +101,7 @@ def analyse(texte, lettre):
 
 # Affichez le texte "nettoyé"
 
-# Effectuez l'analyse de fréquences
+# Effectuez l'analyse de fréquence
 ```
 
 ````{solution}
@@ -184,7 +184,7 @@ txt = suppression_chiffres(txt)
 # Affichez le texte "nettoyé"
 print(txt)
 
-# Effectuez l'analyse de fréquences
+# Effectuez l'analyse de fréquence
 print(analyse(txt, "e"))
 print(analyse(txt, "a"))
 print(analyse(txt, "t"))
