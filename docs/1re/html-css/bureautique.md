@@ -85,7 +85,7 @@ utilisant les styles** en suivant les indications suivantes:
 
 8. Table des matières
 
-    - Ajoutez une table des matières automatiques après le titre du document.
+    - Ajoutez une table des matières automatique après le titre du document.
 
 9. Saut de page
 
