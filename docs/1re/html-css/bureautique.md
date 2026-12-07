@@ -60,8 +60,8 @@ utilisant les styles** en suivant les indications suivantes:
       espace d'au moins 12 pt après.
     - Les sous-titres `<h2>` doivent être en gras. De plus, il faut ajouter un
       espace d'au moins 12 pt avant.
-    - Les sous-titres `<h3>` peuvent conserver le formatage standard, mais en
-      "Arial".
+    - Les sous-sous-titres `<h3>` peuvent conserver le formatage standard, mais
+      en "Arial".
 
 4. Paragraphes
 
@@ -83,8 +83,16 @@ utilisant les styles** en suivant les indications suivantes:
 
     - L'apparence doit être la même que sur la page Web.
 
-Vérifiez que les paragraphes ne sont pas coupés par un passage à la page
-suivante, sinon ajoutez un saut de page.
+8. Table des matières
+
+    - Ajoutez une table des matières automatiques après le titre du document.
+
+9. Saut de page
+
+    - Ajoutez un saut de page après la table des matières.
+
+    - Vérifiez que les paragraphes ne sont pas coupés par un passage à la page
+    suivante, sinon ajoutez un saut de page.
 
 
 
