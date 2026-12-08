@@ -905,24 +905,20 @@ régler la priorité des opérations avec des parenthèses.
 ````
 
 ### Exercice {num2}`exercice`
-Écrivez un petit programme en Python permettant de calculer le volume d'un
-cylindre en fonction de son rayon et de sa hauteur. Le programme contiendra les
-lignes suivantes :
+Écrivez un programme permettant de calculer le volume d'un cylindre en fonction
+de son rayon et de sa hauteur en utilisant les étapes suivantes:
 
--   Créer une variable `pi` contenant la valeur `3.14`.
+- Stockez la valeur `3.14` dans la variable `pi`.
+- Stockez la valeur `30` dans la variable `hauteur`.
+- Stockez la valeur `11`  dans la variable `diametre`.
+- Calculez et stockez le `rayon` sachant que le rayon est la moitié du diamètre.
+- Calculez et stockez l'`aire` sachant que l'aire du disque correspond au
+  résultat de $\pi \cdot r^2$
+- Calculez et stockez le `volume` sachant que le volume correspond à l'aire du
+  disque multiplié par sa hauteur.
 
--   Créer une variable `hauteur` contenant la valeur `30`
-
--   Créer une variable `rayon` contenant la moitié de 11
-
--   Créer une variable `aire_disque` contenant le résultat de
-    $\pi \cdot r^2$
-
--   Créer une variable `volume` contenant le résultat de l'aire du
-    disque multiplié par la hauteur.
-
-Au terme de l'exécution de ce programme, la variable `volume` devrait
-contenir la valeur `2849.55`
+Exécutez votre programme, la variable `volume` devrait contenir la
+valeur `2849.55`
 
 ```{exec} python
 :editor: ac388a32-91a1-438e-b082-71550202565c
@@ -937,9 +933,10 @@ print(volume)
 :linenos:
 pi = 3.14
 hauteur = 30
-rayon = 11 / 2 #ou rayon = 5.5
-aire_disque = pi * rayon ** 2
-volume = aire_disque * hauteur
+diametre = 11
+rayon = diametre / 2
+aire = pi * rayon ** 2
+volume = aire * hauteur
 
 # Affiche le volume
 print(volume)
@@ -962,41 +959,45 @@ mathématiques, voici les principaux.
 
 ### Exercice {num2}`exercice`
 
-Écrivez un programme Python contenant une variable `x` initialisée à 10.
-Puis, complétez ce programme pour que celui-ci effectue les opérations
-suivantes en utilisant les opérateurs d'affectation combinée:
+À chaque étape, indiquez quelle valeur est stockée dans la variable `x`.
 
--   Ajoute 3 à `x`
-
--   Soustrais 8 à `x`
-
--   Multiplie `x` par 10
-
--   Divise `x` par 5
-
--   Élève `x` à la puissance 3
-
-À la fin de l'exécution de ce programme, la variable `x` devrait contenir la
-valeur `1000`
-
-```{exec} python
-:editor: df136ddf-cd4a-4044-88f0-b061f0568d69
-# Écrivez le programme ici
+```{role} input(quiz-input)
+:right: width: 8rem;
+:check: trim lowercase
 ```
 
-
-````{solution}
-```{exec} python
-:linenos:
-x = 10
-x += 3
-x -= 8
-x *= 10
-x /= 5
-x **= 3
-
-print(x)
-```
+````{quiz}
+{.lower-alpha-paren}
+1.  {input}`10`
+    ```{exec} python
+    :when:
+    x = 10
+    ```
+2.  {input}`13`
+    ```{exec} python
+    :when:
+    x += 3
+    ```
+3.  {input}`5`
+    ```{exec} python
+    :when:
+    x -= 8
+    ```
+4.  {input}`50`
+    ```{exec} python
+    :when:
+    x *= 10
+    ```
+5.  {input}`10`
+    ```{exec} python
+    :when:
+    x /= 5
+    ```
+6.  {input}`1000`
+    ```{exec} python
+    :when:
+    x **= 3
+    ```
 ````
 
 ### Exercice {num2}`exercice`

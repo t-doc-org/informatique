@@ -108,27 +108,24 @@ de type caractère et le mot est alors affiché tel quel.
 
 ### Exercice {num2}`exercice`
 
-{.lower-alpha-paren}
-1.  Écrivez un programme qui permet d'effectuer les 4 opérations de base
-    (addition, soustraction, multiplication et division) avec les nombres 13 et
-    2 en affichant le résultat.
-2.  Nous aimerions faire de même avec 10 et 3, 8 et 5, ainsi que 15 et 29.\
-    Comment faire pour ne pas tout réécrire à chaque fois?\
-    Notez la réponse par un commentaire dans le code.
+Le programme ci-dessous effectue les 4 opérations de base (addition,
+soustraction, multiplication et division) des nombres $13$ et $2$ et affiche le
+résultat.
+
+Comment modifier ce programme pour effectuer les 4 opérations de base de
+n'importe quels nombres en effectuant un minimum de changements?
 
 ```{exec} python
 :editor: bbe7500d-5a86-4648-9701-5ccc08ddff8c
-# Écrivez le programme ici
+print(13 + 2)
+print(13 - 2)
+print(13 * 2)
+print(13 / 2)
 ```
 
 ````{solution}
 ```{exec} python
 :linenos:
-print(13 + 2)
-print(13 - 2)
-print(13 * 2)
-print(13 / 2)
-
 # Il faut utiliser des variables.
 a = 13              # changer la valeur de a
 b = 2               # changer la valeur de b
@@ -145,10 +142,10 @@ print(a / b)
 réponse:
 
 {.lower-alpha-paren}
-1. 452.52 + 27.78 =
+1. 452.5 + 27.7 =
 2. 5.65 * 3.4 =
 3. 4 569 - 8 532 =
-4. 56 / 3 =
+4. 48 / 3 =
 5. Calculer le quotient de la division entière de 345 par 37.
 6. Calculer le reste de la division de 345 par 37.
 
@@ -160,10 +157,10 @@ réponse:
 ````{solution}
 ```{exec} python
 :linenos:
-print("452.52 + 27.78 = ", 452.52 + 27.78)
+print("452.5 + 27.7 = ", 452.5 + 27.7)
 print("5.65 * 3.4 = ", 5.65 * 3.4)
 print("4569 - 8532 = ", 4569 - 8532)
-print("56 / 3 = ", 56 / 3)
+print("48 / 3 = ", 48 / 3)
 print("Le quotient de la division entière de 345 par 37 est ", 345 // 37)
 print("Le reste de la division de 345 par 37 est ", 345 % 37)
 ```
@@ -205,8 +202,8 @@ print("Le reste de la division de 345 par 37 est ", 345 % 37)
     ```
 3.  Que se passe-t-il si les prix de base (dans l'éditeur de la partie a)
     changent? Est-ce que les prix après réductions s'adaptent aussi?
-    Si ce n'est pas le cas, adapter votre programme pour que les prix après
-    réductions soient calculer en fonction des prix de base.
+    Si ce n'est pas le cas, adaptez votre programme pour que les prix après
+    réductions soient calculés en fonction des prix de base.
 
 ````{solution}
 ```{exec} python
@@ -266,36 +263,8 @@ print(prenom, age, taille)
 ### Exercice {num2}`exercice`
 
 {.lower-alpha-paren}
-1.  Complétez le programme pour demander à l'utilisateur la couleur du carré.
-
-    ```{exec} python
-    :editor: 52dd0403-306d-4767-b937-0f4632d6caf3
-    :after: fonctions_dessin_svg
-    :then: rendu
-    couleur =
-    position_x = 100
-    position_y = 50
-    cote = 300
-
-    rectangle(position_x, position_y, cote, cote, couleur)
-    ```
-
-    ````{solution}
-    ```{exec} python
-    :editor:
-    :after: fonctions_dessin_svg
-    :then: rendu
-    # définition des variables
-    couleur = input("Quelle doit être la couleur du carré?")
-    position_x = 100
-    position_y = 50
-    cote = 300
-
-    rectangle(position_x, position_y, cote, cote, couleur)
-    ```
-    ````
-
-2.  Complétez le programme pour demander à l'utilisateur le côté du carré.
+1.  Complétez le programme pour demander à l'utilisateur le longueur du côté du
+    carré.
 
     ```{exec} python
     :editor: 79450216-3949-435f-86ee-f70aea4b0694
@@ -324,7 +293,38 @@ print(prenom, age, taille)
     ```
     ````
 
-2.  Complétez le programme pour demander à l'utilisateur la couleur, le côté et la position (coordonnées x et y) du carré.
+2.  Complétez le programme pour demander à l'utilisateur la couleur du carré. La
+    réponse de l'utilisateur doit être en anglais.
+
+    ```{exec} python
+    :editor: 52dd0403-306d-4767-b937-0f4632d6caf3
+    :after: fonctions_dessin_svg
+    :then: rendu
+    couleur =
+    position_x = 100
+    position_y = 50
+    cote = 300
+
+    rectangle(position_x, position_y, cote, cote, couleur)
+    ```
+
+    ````{solution}
+    ```{exec} python
+    :editor:
+    :after: fonctions_dessin_svg
+    :then: rendu
+    # définition des variables
+    couleur = input("Quelle doit être la couleur du carré?")
+    position_x = 100
+    position_y = 50
+    cote = 300
+
+    rectangle(position_x, position_y, cote, cote, couleur)
+    ```
+    ````
+
+3.  Complétez le programme pour demander à l'utilisateur la couleur, le côté et
+    la position (coordonnées x et y) du carré.
 
     ```{exec} python
     :editor: fe81fd86-5851-48f5-9f4a-f6aa7ad7bc32
@@ -394,7 +394,7 @@ Lisez toujours le message d'erreur qui donne différentes informations:
 ```{exec} python
 :editor:
 print("Bienvenue dans ce nouveau programme!)
-print(nombre_de_pommes = 10)
+nombre_de_pommes = "10"
 print("Vous devez payer" nombre_de_pommes * 1.5 "CHF")
 print(Fin du programme)
 ```
@@ -483,5 +483,32 @@ Merci, 60.2 °F équivalent à 15.666666666666668 °C
 fahrenheit = float(input("Température en °F: "))
 celsius = (fahrenheit - 32) / 1.8
 print("Merci,", fahrenheit, "°F équivaut à", celsius, "°C")
+```
+````
+
+````{admonition} Le saviez vous?
+:class: attention, dropdown
+Comme vous l'avez vu en cours de maths, il existe une infinité de nombres réels
+(les nombres à virgule). Pourtant, la mémoire d'un ordinateur, tout comme la
+nôtre, est limitée et ne peut pas tous les enregistrer.
+
+Alors, quels nombres à virgule un ordinateur peut-il représenter de manière
+exacte?<br>
+
+Puisqu'il fonctionne en binaire, un ordinateur ne stocke exactement que les
+nombres qui peuvent s'écrire sous forme de fractions avec une puissance de 2 au
+dénominateur, comme $0.5 = \dfrac{1}{2}$, $0.25 = \dfrac{1}{4} = \dfrac{1}{2^2}$
+ou $0.625 = \dfrac{1}{8} = \dfrac{1}{2^3}$, ainsi que leurs sommes (par exemple
+$0.5 + 0.625 = 1.125$.
+
+En revanche, des nombres comme $0.1$ ou $0.2$ ne peuvent pas être décomposés en
+puissances de 2. L'ordinateur est donc obligé d'arrondir leur valeur pour les
+mettre en mémoire. C'est pour cette raison que certains calculs pourtant
+évidents pour nous donnent des résultats légèrement faux sur ordinateur, même
+s'il calcule beaucoup plus vite que nous !
+
+
+```{exec} python
+print(0.1 + 0.2)
 ```
 ````
