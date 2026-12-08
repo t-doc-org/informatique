@@ -8,5 +8,7 @@ listes-intro
 listes-bases
 listes-in
 listes-for
-listes-projet
+projet-exemple
+projet-consignes
+projet-grille-evaluation
 ```

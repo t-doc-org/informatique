@@ -1,9 +1,7 @@
 % Copyright 2026 Caroline Blank <caro@c-space.org>
 % SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
-# Listes - Escape game
-
-But: Créer un escape game en Python.
+# Projet - Exemple
 
 ## Exemple
 
@@ -212,5 +210,6 @@ while histoire_terminee == False:
 
 # texte final
 print("J'espère que cette histoire t'a plu!")
-
 ```
+
+
