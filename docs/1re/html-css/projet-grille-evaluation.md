@@ -1,7 +1,7 @@
 % Copyright 2026 Caroline Blank <caro@c-space.org>
 % SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
-# Projet - Grilles d'évaluation
+# Projet - Grille d'évaluation
 
 
 | Critères                                                                                            | Points |
