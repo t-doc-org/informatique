@@ -50,6 +50,7 @@ def suppression_accents(texte):
   return texte
 
 def suppression_pontuation(texte):
+  texte = texte.replace(" ", "")
   texte = texte.replace("'", "")
   texte = texte.replace(",", "")
   texte = texte.replace(".", "")
