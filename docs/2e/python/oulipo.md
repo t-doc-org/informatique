@@ -126,6 +126,7 @@ def suppression_accents(texte):
   return texte
 
 def suppression_pontuation(texte):
+  texte = texte.replace(" ", "")
   texte = texte.replace("'", "")
   texte = texte.replace(",", "")
   texte = texte.replace(".", "")
@@ -176,7 +177,6 @@ def analyse(texte, lettre):
 # "Nettoyez" le texte
 txt = texte1
 txt = txt.lower()
-txt = txt.replace(" ", "")
 txt = suppression_accents(txt)
 txt = suppression_pontuation(txt)
 txt = suppression_caracteres_speciaux(txt)

@@ -417,9 +417,8 @@ print(sports, len(sports))
 1.  Demandez à l'utilisateur d'entrer 6 nombres et stockez-les dans la liste
     `nombres`.
 2.  Affichez la liste.
-3.  Triez la liste.
-4.  Affichez la liste.
-5.  Inversez l'ordre des éléments.
+3.  Triez la liste et affichez la liste.
+5.  Inversez l'ordre des éléments et affichez la liste.
 6.  Affichez la somme des éléments.
 
 ```{exec} python
