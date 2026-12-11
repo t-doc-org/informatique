@@ -58,6 +58,7 @@ liste_vide = []
 
 ### Exercice {num2}`exercice`
 
+{.lower-alpha-paren}
 1.  Créez les listes suivantes en Python :
     - La liste des salles de classe dans lesquelles tu as des cours.
     - La liste des années de naissance des membres de ta famille.
@@ -300,6 +301,7 @@ ma_liste.count(mon_element)
 ```
 
 ````{quiz}
+{.lower-alpha-paren}
 1.  {input}`7`
     {quiz-hint}`Le premier élément se trouve à l'index 0.`
     Que va afficher ce programme?
@@ -375,6 +377,7 @@ ma_liste.count(mon_element)
 
 ### Exercice {num2}`exercice`
 
+{.lower-alpha-paren}
 1.  Créez une liste, nommée `sports` avec les éléments suivants: `kayak`,
     `escrime` et `escalade`.
 2.  Affichez la liste et son nombre d'éléments.
@@ -414,6 +417,7 @@ print(sports, len(sports))
 
 ### Exercice {num2}`exercice`
 
+{.lower-alpha-paren}
 1.  Demandez à l'utilisateur d'entrer 6 nombres et stockez-les dans la liste
     `nombres`.
 2.  Affichez la liste.
@@ -445,6 +449,8 @@ print(sum(nombres))
 ### Exercice {num2}`exercice`
 
 Sans exécuter le code, répondez aux questions suivantes:
+
+{.lower-alpha-paren}
 1. Que va retourner `nombres.index(5)`?
 2. Que va retourner `nombres.index(3)`?
 2. Que va retourner `nombres.count(1)`?
@@ -511,7 +517,7 @@ print(ingredients)
 ```
 ````
 
-### Exercice {num2}`exercice`
+<!-- ### Exercice {num2}`exercice`
 
 Une liste nommée `meteo_semaine` doit contenir les prévisions météo pour les 7
 jours d'une semaine. Cette liste doit contenir 7 éléments, chacun étant un texte
@@ -565,10 +571,11 @@ ajoute_prevision(meteo_semaine, "Lundi", "8")
 
 print(meteo_semaine)
 ```
-````
+```` -->
 
 ### Exercice {num2}`exercice`
 
+{.lower-alpha-paren}
 1. Écrivez un programme qui génère une liste de 1000 nombres entiers tirés au
 hasard entre 1 et 10.
 2. Déterminez le nombre d'occurences de chaque nombre.

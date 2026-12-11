@@ -47,25 +47,20 @@ for note in notes:    # La variable note change de valeur à chaque itération
 
 Avant de les exécuter, déterminez ce que font les programmes suivants.
 
+{.lower-alpha-paren}
 1.  ```{exec} python
-    :editor: 62c85fe3-5435-4c6e-8c68-c88763bc0f0e
-    questions = ["Quelle est ta couleur préférée?",
-                 "Quel est ton animal préféré?",
-                 "Où étudies-tu?"]
-    reponses = []
+    :editor:
+    itineraire = ["Bulle", "Riaz", "Marsens", "Echarlens", "Charmey"]
+    print("Début de l'itinéraire")
 
-    for question in questions:
-      print(question)
-      reponse = input("Réponse: ")
-      reponses.append(reponse)
+    for ville in itineraire:
+        print("Vas à", ville)
 
-    print("Tes réponses: ", reponses)
-    if reponses[2] == "STX":
-      print("Tu es dans la meilleure école ;-)")
+    print("Tu es arrivé!")
     ```
 
 2.  ```{exec} python
-    :editor: 7f08c47a-00a7-47f8-9ce1-305e46961f22
+    :editor:
     notes = [5.5, 3.8, 6, 6, 3.5, 4,5]
     nb_notes_insuf = 0
 
@@ -78,12 +73,13 @@ Avant de les exécuter, déterminez ce que font les programmes suivants.
 
 ## Exercice {num2}`exercice`
 
+{.lower-alpha-paren}
 1. Écrivez une programme qui génère une liste de 50 nombres entiers tirés au
 hasard entre 1 et 1000.
-2. Déterminez le maximum de la liste en définissant une fonction
-`maximum(liste)`.
-3. Déterminez le minimum de la liste en définissant une fonction
-`minimum(liste)`.
+2. Déterminez le nombre de nombres strictement supérieurs à 850.
+3. Définissez une fonction `sup(liste, limite)` qui prend en paramètre une liste
+    et une limite et qui retourne le nombres de nombres de la `liste` qui sont
+    supérieurs à la `limite` donnée.
 
 ```{exec} python
 :editor: 51fa6ba6-954c-4728-ab9a-b264c595416f
@@ -95,77 +91,33 @@ hasard entre 1 et 1000.
 :linenos:
 from random import randint
 
-def maximum(listes_nombres):
-  max = listes_nombres[0]
-  for nombre in listes_nombres:
-    if nombre > max:
-      max = nombre
-  return max
-
-def minimum(listes_nombres):
-  min = listes_nombres[0]
-  for nombre in listes_nombres:
-    if nombre < min:
-      min = nombre
-  return min
-
-
 nombres = []
 
 # Genère la liste de 50 nombres entiers
 for _ in range(50):
   nombres.append(randint(1, 1000))
 
-print("Le maximum est", maximum(nombres))
-print("Le minimum est", minimum(nombres))
+limite = 850
+n = 0
+for nombre in liste:
+  if nombre > limite:
+    n += 1
+
+print("Il y a", n, "nombres supérieurs à", limite, ".")
 print(nombres)
 ```
 ````
 
 ## Exercice {num2}`exercice`
 
-Complétez le programme ci-dessous afin qu'il affiche correctement l'itinéraire
-de la manière suivante:
-
-```{code-block} text
-Début de l'itinéraire
-Vas à Bulle
-Vas à Riaz
-Vas à Marsens
-Vas à Echarlens
-Vas à Charmey
-Tu es arrivé!
-```
-
-```{exec} python
-:editor: dc635abe-c4ee-4beb-badd-02733dff234e
-itineraire = ["Bulle", "Riaz", "Marsens", "Echarlens", "Charmey"]
-
-# Complétez le programme à partir de là
-```
-
-````{solution}
-```{exec} python
-:linenos:
-itineraire = ["Bulle", "Riaz", "Marsens", "Echarlens", "Charmey"]
-print("Début de l'itinéraire")
-for ville in itineraire:
-    print("Vas à", ville)
-print("Tu es arrivé!")
-```
-````
-
-## Exercice {num2}`exercice`
-
-Une liste de notes a été donnée par un autre utilisateur et sauvegardée dans la
+Une liste de notes a été générée aléatoirement et sauvegardée dans la
 variable `notes`.
 
-1. Calculez le nombre de notes insuffisantes.
-2. Calculez la moyenne.
+{.lower-alpha-paren}
+1. Déterminez le nombre de notes insuffisantes.
+2. Déterminez la moyenne.
 3. Déterminez la meilleure note obtenue.
-
-Ne vous préoccupez pas de la première ligne, celle-ci permet juste de demander
-une liste à l'utilisateur et d'enregistrer le résultat dans la variable `notes`.
+4. Définissez 3 fonctions pour effectuer a), b) et c).
 
 ```{exec} python
 :name: python-liste-notes

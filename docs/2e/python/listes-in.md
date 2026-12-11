@@ -20,9 +20,9 @@ notes = [5, 5.5, 4, 5.5, 6]
 note = 5
 
 if note in notes:
-    print(note, "est dans la liste")
+	print(note, "est dans la liste")
 else:
-    print(note, "n'est pas dans la liste")
+	print(note, "n'est pas dans la liste")
 ```
 
 ## Exercice {num2}`exercice`
@@ -59,15 +59,15 @@ print("Sans avis.")
 locomotion = input("Quel moyen de locomotion utilises-tu pour aller au travail: ")
 
 if locomotion in ["à pied", "trottinette", "skateboard", "vélo"]:
-    print("C'est très écologique!")
+	print("C'est très écologique!")
 elif locomotion in ["bus", "train", "tram"]:
-    print("C'est un bon geste!")
+	print("C'est un bon geste!")
 elif locomotion in ["voiture", "sidecar", "vespa", "moto", "scooter"]:
-    print("C'est acceptable!")
+	print("C'est acceptable!")
 elif locomotion == "avion":
-    print("Sans commentaire.")
+	print("Sans commentaire.")
 else:
-    print("Sans avis.")
+	print("Sans avis.")
 ```
 ````
 
@@ -98,51 +98,126 @@ destination = input("Où veux-tu aller: ")
 
 ligne_nord = ["Châtelet", "Opéra", "République", "Bastille"]
 ligne_sud = ["Gare du Nord", "Gare de Lyon", "Saint-Michel Notre-Dame",
-             "Auber", "Porte d'Italie"]
+			 "Auber", "Porte d'Italie"]
 
 if destination in ligne_nord:
-    print("Prends la ligne nord.")
+	print("Prends la ligne nord.")
 elif destination in ligne_sud:
-    print("Prends la ligne sud.")
+	print("Prends la ligne sud.")
 else:
-    print("Tu ne peux pas te rendre à cet arrêt.")
+	print("Tu ne peux pas te rendre à cet arrêt.")
 ```
 ````
 
 ## Exercice {num2}`exercice`
 
-Complétez le programme ci-dessous afin que l'utilisateur puisse petit à petit
-créer une liste avec les codes postaux dans lesquels il souhaite se rendre.
-Cette liste des codes postaux ne doit jamais contenir de doublons! Si
-l'utilisateur essaie d'en entrer un, le programme affichera "Erreur, ce code
-postal est déjà dans la liste" et continuera ensuite normalement. Le programme
-s'arrête quand l'utilisateur entre un code postal négatif. À ce moment, la liste
-des codes postaux est simplement affichée.
+Complétez le programme ci-dessous afin que l'utilisateur puisse créer petit à
+petit sa `playlist` en ajoutant des titres de chansons.
+
+Cette liste ne doit jamais contenir de doublons! Si l'utilisateur essaie
+d'ajouter un titre qui est déjà présent, le programme affichera "Erreur, ce
+titre est déjà dans la playlist" et continuera ensuite normalement. Le programme
+s'arrête quand l'utilisateur entre le mot "stop". À ce moment, la playlist est
+simplement affichée.
+
+
 
 ```{exec} python
 :editor: 61ad2b94-75ec-449a-9bb9-a9f5691fe626
 # Complétez le programme
-codes_postaux = []
+playlist = []
+chanson = input("Entre le titre d'une chanson: ")
 
-code_postal = int(input("Entre un code postal: "))
+print("Erreur, ce titre est déjà dans la playlist.")
 
-print("Erreur, ce code postal est déjà dans la liste.")
-
-print(codes_postaux)
+print(playlist)
 ```
 
 ````{solution}
 ```{exec} python
 :linenos:
-codes_postaux = []
-code_postal = int(input("Entre un code postal : "))
-while code_postal >= 0:
-    if code_postal in codes_postaux:
-        print("Erreur, ce code postal est déjà dans la liste.")
-    else:
-        codes_postaux.append(code_postal)
-    code_postal = int(input("Entre un code postal : "))
+playlist = []
+chanson = input("Entre le titre d'une chanson: ")
 
-print(codes_postaux)
+while chanson != "stop":
+	if chanson in playlist:
+		print("Erreur, ce titre est déjà dans la playlist.")
+	else:
+		playlist.append(chanson)
+	chanson = input("Entre le titre d'une chanson: ")
+
+print(playlist)
+```
+````
+
+## Exercice {num2}`exercice`
+
+Un algorithme sur Spotify a généré une liste des meilleures chansons d'Ed
+Sheeran.
+
+Complétez le programme ci-dessous qui demande à l'utilisateur, à deux reprises,
+quel titre d'Ed Sheeran il souhaite supprimer.
+
+Si le titre est dans la playlist, il sera supprimé suivit du message
+[La chanson] "a été supprimée"; sinon, le programme affichera:
+[La chanson] "n'est pas dans la playlist!".
+
+Testez votre programme avec les chansons "Perfect" et "Thinking Out Loud".
+
+```{exec} python
+:editor: 54649e3e-a3d8-45eb-8a6c-e1177a838797
+# Complétez le programme
+playlist =[
+    "Shape of You",
+    "Perfect",
+    "The A Team",
+    "Photograph",
+    "Castle on the Hill",
+    "Shivers",
+    "Bad Habits",
+    "I See Fire",
+    "Lego House",
+    "Don't",
+    "Sing",
+    "Happier",
+    "Afterglow",
+]
+
+# Demandez deux fois à l'utilisateur une chanson à supprimer
+
+
+
+print(playlist)
+```
+
+````{solution}
+```{exec} python
+:linenos:
+playlist =[
+    "Shape of You",
+    "Perfect",
+    "The A Team",
+    "Photograph",
+    "Castle on the Hill",
+    "Shivers",
+    "Bad Habits",
+    "I See Fire",
+    "Lego House",
+    "Don't",
+    "Sing",
+    "Happier",
+    "Afterglow",
+]
+
+# Demandez deux fois à l'utilisateur une chanson à supprimer
+for _ in range(2):
+	chanson = input("Quelle chanson d'Ed Sheeran veux-tu supprimer?")
+	if chanson in playlist:
+		playlist.remove(chanson)
+		print(chanson, "a été supprimée")
+	else:
+		print(chanson, "n'est pas dans la playlist!")
+
+print(playlist)
 ```
 ````
