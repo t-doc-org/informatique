@@ -98,12 +98,12 @@ for _ in range(50):
   nombres.append(randint(1, 1000))
 
 limite = 850
-n = 0
+compteur = 0
 for nombre in liste:
   if nombre > limite:
-    n += 1
+    compteur += 1
 
-print("Il y a", n, "nombres supérieurs à", limite, ".")
+print("Il y a", compteur, "nombres supérieurs à", limite, ".")
 print(nombres)
 ```
 ````
