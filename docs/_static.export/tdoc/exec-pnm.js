@@ -52,13 +52,9 @@ class PnmRunner extends Runner {
     constructor(node) {
         super(node);
         this.output = this.sectionedOutput();
-    }
-
-    addControls(controls) {
         if (this.when.includes('click')) {
-            this.runCtrl = controls.appendChild(this.runControl());
+            this.runCtrl = this.addControl(0, this.runControl());
         }
-        super.addControls(controls);
     }
 
     async run(run_id) {
