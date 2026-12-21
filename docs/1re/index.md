@@ -21,7 +21,8 @@ change chaque semaine. Pensez à vérifier l'horaire régulièrement.
 ```{toctree}
 architecture/index
 html-css/index
-python/index
+python/index-1
+python/index-2
 representation-info/index
 numerique-et-societe/index
 microbit/index

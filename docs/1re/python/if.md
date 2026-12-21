@@ -147,7 +147,7 @@ print("Bonne séance de cinéma!")
 ```
 
 Dans l'exemple ci-dessus, il y a le choix entre trois types de films (action,
-comédie et horreur). Le branchement `else` gérera tous les autres cas. Remplacer
+comédie et horreur). Le branchement `else` gérera tous les autres cas. Remplacez
 la valeur de la variable `type_film` par "action", "horreur" ou "drame". Que se
 passe-t-il?
 
@@ -257,7 +257,7 @@ passe-t-il?
       cercle(position_x, position_y, longueur, couleur)
     elif choix == "rectangle":
       couleur = "green"
-      rectangle(position_x, position_y, longueur, longueur, couleur)
+      rectangle(position_x, position_y, longueur + 50, longueur, couleur)
     else:
       print("Choix pas valide.")
     ```
@@ -284,7 +284,7 @@ passe-t-il?
       if choix == "cercle":
         cercle(position_x, position_y, longueur, couleur)
       elif choix == "rectangle":
-        rectangle(position_x, position_y, longueur, longueur, couleur)
+        rectangle(position_x, position_y, longueur + 50, longueur, couleur)
       else:
         print("Choix pas valide.")
       ```
@@ -303,7 +303,7 @@ passe-t-il?
         cercle(position_x, position_y, longueur, couleur)
       elif choix == "rectangle":
         couleur = "green"
-        rectangle(position_x, position_y, longueur, longueur, couleur)
+        rectangle(position_x, position_y, longueur + 50, longueur, couleur)
       else:
         print("Choix pas valide.")
       ```
@@ -320,7 +320,7 @@ passe-t-il?
 
       cercle(position_x, position_y, longueur, couleur)
       couleur = "green"
-      rectangle(position_x, position_y, longueur, longueur, couleur)
+      rectangle(position_x, position_y, longueur + 50, longueur, couleur)
       ```
     ````
     `````
@@ -331,7 +331,7 @@ passe-t-il?
     :after: fonctions_dessin_svg
     :when:
     :linenos:
-    choix = rectangle
+    choix = "rectangle"
     position_x = 200
     position_y = 200
     longueur = 150
@@ -358,7 +358,7 @@ passe-t-il?
       :class: hidden
       :after: fonctions_dessin_svg
       :then: rendu
-      choix = "rectangle"
+      choix = "ovale"
       position_x = 200
       position_y = 200
       longueur = 150
@@ -399,22 +399,28 @@ passe-t-il?
     :after: fonctions_dessin_svg
     :when:
     :linenos:
-    choix = "rectangle"
+    choix = "ovale"
     position_x = 200
     position_y = 200
     longueur = 150
     couleur = "blue"
 
-    if choix = "cercle":
+    if choix == "cercle":
       cercle(position_x, position_y, longueur, couleur)
-    elif choix = "rectangle":
+    elif choix == "rectangle":
       rectangle(position_x, position_y, longueur, longueur, couleur)
     else:
       triangle((100, 100), (400, 150), (250, 300), couleur)
     ```
     `````{quiz}
     ````{quiz-check}
-    - : Ce programme génère une erreur.
+    - :
+      ```{exec} python
+      :after: ex1.4
+      :when: load
+      :then: rendu
+      :class: hidden
+      ```
     - ```{exec} python
       :when: load
       :class: hidden
@@ -451,26 +457,88 @@ passe-t-il?
       else:
         triangle((100, 100), (400, 150), (250, 300), couleur)
       ```
-    - ```{exec} python
-      :when: load
-      :class: hidden
-      :after: fonctions_dessin_svg
-      :then: rendu
-      choix = rectangle
-      position_x = 200
-      position_y = 200
-      longueur = 150
-      couleur = "blue"
-
-      if choix == "cercle":
-        cercle(position_x, position_y, longueur, couleur)
-      elif choix == "rectangle":
-        rectangle(position_x, position_y, longueur, longueur, couleur)
-      else:
-        triangle((100, 100), (400, 150), (250, 300), couleur)
-      ```
+    - Ce programme génère une erreur.
     ````
     `````
+
+### Exercice {num2}`exercice`
+
+```{role} input(quiz-input)
+:right: width: 10rem;
+:check: json remove
+```
+
+````{quiz}
+{.lower-alpha-paren}
+1.  {input}`{"Jaune": true}`
+    Qu'affiche le progamme suivant?
+
+    ```{code-block} python
+    :linenos:
+    a = 2
+    if a != 2:
+      print("Rouge")
+    elif a < 2:
+      print("Bleu")
+    else:
+      print("Jaune")
+    ```
+2.  {input}`{"0": true, "-x+2": "Il faut remplacer x par sa valeur."}`
+    Qu'affiche le progamme suivant?
+
+    ```{code-block} python
+    :linenos:
+    x = 2
+    if x <= -1:
+      print(2 * x + 1)
+    elif x <= 3:
+      print(-x + 2)
+    else:
+      print(2 * x - 5)
+    ```
+3.  {input}`{"5": true, "0": "Attention à la priorité des opérations."}`
+    Qu'affiche le progamme suivant?
+
+    ```{code-block} python
+    :linenos:
+    y =  0
+    if y <= 1:
+      y = 5 + 3 * y
+    elif y <= 3:
+      y += 4
+    else:
+      y = y * y - 1
+    print(y)
+    ```
+````
+
+### Exercice {num2}`exercice`
+
+Le programme ci-dessous contient trois erreurs, corrigez-les.
+
+```{exec} python
+:editor:
+a = 3                  # changer la valeur de a pour tester votre programme
+if a > 5
+  print(a, "est plus grand que 5.")
+elif a = 5:
+  print(a, "est égal à 5.")
+else a < 5:
+  print(a, "est plus petit que 5.")
+```
+
+````{solution}
+```{exec} python
+:editor:
+a = 3                  # changer la valeur de a pour tester votre programme
+if a > 5:
+  print(a, "est plus grand que 5.")
+elif a == 5:
+  print(a, "est égal à 5.")
+else:
+  print(a, "est plus petit que 5.")
+```
+````
 
 
 ### Exercice {num2}`exercice`
@@ -478,15 +546,13 @@ passe-t-il?
 Écrivez l'algorithme suivant en Python:
 
 ```{code-block} text
-Demander à l'utilisateur d'entrer un nombre positif et sauvegarder la valeur dans la variable a
+Demandez à l'utilisateur d'entrer un nombre positif et sauvegardez la valeur dans la variable a.
 Si a est plus petit que 0 alors
-  écrire "Ce nombre n'est pas positif."
+  écrivez "Ce nombre n'est pas positif."
 ```
 
 ```{exec} python
 :editor: f0cd9039-aa2a-4a6e-a855-ad51d4cd557e
-a = float(input("Entrez un nombre positif: "))
-# Complétez le programme ici
 ```
 
 ````{solution}
@@ -500,43 +566,22 @@ if a < 0:
 
 ### Exercice {num2}`exercice`
 
-Écrivez l'algorithme suivant en Python:
+{.lower-alpha-paren}
+1.  Écrivez l'algorithme suivant en Python:
 
-```{code-block} text
-Demander à l'utilisateur d'entrer la valeur de a et sauvegarder la valeur dans la variable a
-Demander à l'utilisateur d'entrer la valeur de b et sauvegarder la valeur dans la variable b
-Si a est plus petit que b alors
-  écrire "a est plus petit que b"
-Sinon
-  écrire "a est plus grand que b"
-```
+    ```{code-block} text
+    Demandez à l'utilisateur d'entrer la valeur de a et sauvegardez la valeur dans la variable a.
+    Demandez à l'utilisateur d'entrer la valeur de b et sauvegardez la valeur dans la variable b.
+    Si a est plus petit que b alors
+      écrivez "a est plus petit que b"
+    Sinon
+      écrivez "a est plus grand que b"
+    ```
+2.  Que se passe-t-il si `a` est égal à `b`? Améliorez le programme en traitant
+    aussi le cas où `a` est égal à `b`.
 
 ```{exec} python
 :editor: 3d40e18b-534c-48ae-a1a3-025ad03f9392
-# Écrivez le programme ici
-```
-
-````{solution}
-```{exec} python
-:linenos:
-a = float(input("Valeur de a: "))
-b = float(input("Valeur de b: "))
-if a < b:
-  print("a est plus petit que b.")
-else:
-  print("a est plus grand que b.")
-```
-````
-
-### Exercice {num2}`exercice`
-
-Reprenons l'exercice précédent. Que se passe-t-il si a est égal à b?
-
-Améliorez le programme précédent en traitant aussi le cas où a est égal à b.
-
-```{exec} python
-:editor: d5a6da62-0c1a-4ea7-a1b2-910848086c35
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -553,57 +598,7 @@ else:
 ```
 ````
 
-### Exercice {num2}`exercice`
 
-```{exec} python
-:editor: 49f2047d-751c-42d6-8832-40953fa8db92
-# Complétez le programme seulement où il y a les ...
-a = ...       # choisissez une valeur pour a
-if ... :
-  print("a est plus grand que 5.")
-elif ... :
-  print("a est égal à 5.")
-else:
-  print("a est ...")
-```
-
-Testez la justesse de votre code avec différentes valeurs de a.
-
-````{solution}
-```{exec} python
-:editor:
-a = ...                                 # choisir la valeur de a
-if a > 5:
-  print("a est plus grand que 5.")
-elif a == 5:                           # a == 5 pour la comparaison
-  print("a est égal à 5.")
-else:
-  print("a est plus petit que 5.")
-```
-````
-
-### Exercice {num2}`exercice`
-
-```{role} input(quiz-input)
-:right: width: 10rem;
-:check: json remove lowercase
-```
-
-````{quiz}
-{input}`{"0": true, "-x+2": "Il faut remplacer x par sa valeur."}`
-Que va afficher ce programme?
-
-```{code-block} python
-:linenos:
-x = 2
-if x <= -1:
-  print(2 * x + 1)
-elif x <= 3:
-  print(-x + 2)
-else:
-  print(2 * x - 5)
-```
-````
 
 ### Exercice {num2}`exercice`
 
@@ -612,9 +607,6 @@ majeur ou s'il est mineur.
 
 ```{exec} python
 :editor: c590c718-c33d-43da-a078-f7eb37502f9c
-age = int(input("Quel est ton âge?"))
-
-# Complétez le programme ici
 ```
 
 ````{solution}
@@ -627,68 +619,6 @@ else:
   print("Tu es majeur.")
 ```
 ````
-
-### Exercice {num2}`exercice`
-
-Indiquez l'ordre d'exécution (numéros de ligne) et ce que vont afficher les
-programmes suivants?
-
-{.lower-alpha-paren}
-1.  ```{exec} python
-    :when:
-    :linenos:
-    a = 2
-    if a != 2:
-      print("Rouge")
-    elif a < 2:
-      print("Bleu")
-    else:
-      print("Jaune")
-    ```
-
-    ````{solution}
-    1 - 2 - 4 - 6 - 7
-
-    ```{exec} python
-    :linenos:
-    a = 2
-    if a != 2:
-      print("Rouge")
-    elif a < 2:
-      print("Bleu")
-    else:
-      print("Jaune")
-    ```
-    ````
-
-2.  ```{exec} python
-    :when:
-    :linenos:
-    y = 2
-    if y <= -1:
-      y = 3 * y + 5
-    elif y <= 3:
-      y += 4
-    else:
-      y = y * y - 1
-    print(y)
-    ```
-
-    ````{solution}
-    1 - 2 - 4 - 5 - 8
-
-    ```{exec} python
-    :linenos:
-    y = 2
-    if y <= -1:
-      y = 3 * y + 5
-    elif y <= 3:
-      y += 4
-    else:
-      y = y * y - 1
-    print(y)
-    ```
-    ````
 
 ### Exercice {num2}`exercice`
 
@@ -729,35 +659,11 @@ else:
 
 ### Exercice {num2}`exercice`
 
-Écrivez un algorithme qui:
-- demande un nombre à l'utilisateur,
-- soustrait 5,5 à ce nombre,
-- si le résultat est négatif, lui ajoute 10,
-- affiche le résultat obtenu.
-
-```{exec} python
-:editor: d17fb574-66ce-4774-83fa-279a38ff862d
-# Écrivez le programme
-```
-
-````{solution}
-```{exec} python
-nombre = float(input("Choisissez un nombre"))
-nombre = nombre - 5.5
-if nombre < 0:
-  nombre += 10
-print(nombre)
-```
-````
-
-### Exercice {num2}`exercice`
-
 Voici trois programmes:
 
 {.lower-alpha-paren}
 1. Quelles sont les différences?
-2. Indiquez l'ordre d'exécution des lignes.
-3. Que vont-ils afficher?
+2. Que vont-ils afficher?
 
 ````{list-grid} 1fr 1fr 1fr
 - # Programme 1
@@ -847,7 +753,6 @@ Pour une personne de 16 ans, le prix à payer est de 22 francs.
 
 ```{exec} python
 :editor: a7451ba3-2bd7-46f5-a2c6-1ab83c16c970
-# Écrivez le programme
 ```
 
 ````{solution}
@@ -1004,7 +909,6 @@ print(14 % 5)          # Tester avec d'autres valeurs
 
 ```{exec} python
 :editor: 085b1907-ca58-4a00-aab4-bcde5e4092cd
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -1024,7 +928,6 @@ s'il est divisible par 3 et 13.
 
 ```{exec} python
 :editor: 1f78a8da-5f0e-452d-b427-59943fea89f2
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -1048,7 +951,6 @@ programme doit afficher le nombre de solutions et les calculer.
 
 ```{exec} python
 :editor: 71c23a46-21ab-4874-a8be-1928ea37c625
-# Écrivez le programme ici
 ```
 
 ````{solution}

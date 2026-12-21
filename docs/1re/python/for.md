@@ -5,6 +5,23 @@
 :editor-config: store: 'cloud'
 ```
 
+```{exec} python
+:name: fonctions_dessin_svg
+:class: hidden
+:include: fonctions-dessin.py
+:when:
+creation_image(600, 400, "#FFFFFF")
+```
+
+```{exec} python
+:name: rendu
+:class: hidden
+:include: fonctions-dessin.py
+:when:
+# Affiche l'image
+render(img)
+```
+
 # Boucle for
 
 ## Répétition d'un bloc d'instructions
@@ -39,7 +56,7 @@ for _ in range(nb_repetitions):
 
 ### Exercice {num2}`exercice`
 
-Sans les exécuter, qu'afficheront les programmes suivants?
+Sans les exécuter, qu'affichent les programmes suivants?
 
 Ensuite, testez vos réponses en les exécutant.
 
@@ -92,7 +109,7 @@ Que fait le programme suivant?
 
 ````{tab-item} Étape 2
 :sync: etape2
-Modifiez-le pour qu'il affiche 9 fois "Salut".
+Modifiez-le pour qu'il affiche 3 fois "Salut".
 ````
 
 ````{tab-item} Étape 3
@@ -110,7 +127,17 @@ Comment ça va?
 
 ````{tab-item} Étape 4
 :sync: etape4
-Modifiez-le pour qu'à la fin du programme, il affiche "Au revoir!".
+Modifiez-le pour qu'il affiche:
+```{code-block} text
+De bon matin, un perroquet rencontre un autre perroquet et dit:
+Salut
+Comment ça va?
+Salut
+Comment ça va?
+Salut
+Comment ça va?
+Au revoir!
+```
 ````
 
 `````
@@ -124,12 +151,244 @@ for _ in range(6):
 ````{solution}
 ```{exec} python
 :linenos:
+print("De bon matin, un perroquet rencontre un autre perroquet et dit:")
 for _ in range(3):
   print("Salut")
   print("Comment ça va?")
 print("Au revoir!")
 ```
 ````
+
+### Exercice {num2}`exercice`
+
+```{defaults} quiz-check
+:randomize:
+:class: grid-2
+```
+
+{.lower-alpha-paren}
+1. Qu'affiche le progamme suivant?
+
+    ```{exec} python
+    :name: ex1.1
+    :after: fonctions_dessin_svg
+    :when:
+    :linenos:
+    x = 50
+    y = 50
+    largeur = 50
+    longueur = 100
+    couleur = "green"
+
+    for _ in range(3):
+      rectangle(x, y, largeur, longueur, couleur)
+
+    ```
+    `````{quiz}
+    ````{quiz-check}
+    - :
+      ```{exec} python
+      :after: ex1.1
+      :when: load
+      :then: rendu
+      :class: hidden
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 50
+      y = 50
+      largeur = 50
+      longueur = 100
+      couleur = "green"
+
+      for _ in range(3):
+        rectangle(x, y, largeur, longueur, couleur)
+        x += 150
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 50
+      y = 50
+      largeur = 50
+      longueur = 100
+      couleur = "green"
+
+      for _ in range(3):
+        rectangle(x, y, largeur, longueur, couleur)
+        y += 100
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 50
+      y = 50
+      largeur = 50
+      longueur = 100
+      couleur = "green"
+
+      for _ in range(3):
+        rectangle(x, y, largeur, longueur, couleur)
+        x += 150
+        y += 100
+      ```
+    ````
+    `````
+2. Qu'affiche le progamme suivant?
+
+    ```{exec} python
+    :name: ex1.2
+    :after: fonctions_dessin_svg
+    :when:
+    :linenos:
+    x = 200
+    y = 50
+    largeur = 50
+    longueur = 100
+    couleur = "blue"
+
+    for _ in range(2):
+      rectangle(x, y, largeur, longueur, couleur)
+      x += 80
+
+    ```
+    `````{quiz}
+    ````{quiz-check}
+    - :
+      ```{exec} python
+      :after: ex1.2
+      :when: load
+      :then: rendu
+      :class: hidden
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 200
+      y = 50
+      largeur = 50
+      longueur = 100
+      couleur = "blue"
+
+      for _ in range(2):
+        rectangle(x, y, largeur, longueur, couleur)
+        x -= 80
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 200
+      y = 50
+      largeur = 50
+      longueur = 100
+      couleur = "blue"
+
+      for _ in range(2):
+        rectangle(x, y, largeur, longueur, couleur)
+        y += 120
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 200
+      y = 50
+      largeur = 50
+      longueur = 100
+      couleur = "blue"
+
+      for _ in range(2):
+        rectangle(x, y, largeur, longueur, couleur)
+        x += 80
+        y += 80
+      ```
+    ````
+    `````
+3. Qu'affiche le progamme suivant?
+
+    ```{exec} python
+    :name: ex1.3
+    :after: fonctions_dessin_svg
+    :when:
+    :linenos:
+    x = 300
+    y = 100
+    rayon = 50
+    couleur = "magenta"
+
+    for _ in range(4):
+      cercle(x, y, rayon, couleur)
+      x += 80
+      y += 80
+
+    ```
+    `````{quiz}
+    ````{quiz-check}
+    - :
+      ```{exec} python
+      :after: ex1.3
+      :when: load
+      :then: rendu
+      :class: hidden
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 300
+      y = 100
+      rayon = 50
+      couleur = "magenta"
+
+      for _ in range(4):
+        cercle(x, y, rayon, couleur)
+        y += 80
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 300
+      y = 100
+      rayon = 50
+      couleur = "magenta"
+
+      for _ in range(4):
+        cercle(x, y, rayon, couleur)
+        x += 80
+      ```
+    - ```{exec} python
+      :when: load
+      :class: hidden
+      :after: fonctions_dessin_svg
+      :then: rendu
+      x = 300
+      y = 100
+      rayon = 50
+      couleur = "magenta"
+
+      for _ in range(4):
+        cercle(x, y, rayon, couleur)
+        x -= 80
+        y += 80
+      ```
+    ````
+    `````
+
 
 ## Utilisation de la variable de la boucle for
 
@@ -168,7 +427,6 @@ for i in range(10):
 
 ```{exec} python
 :editor: d9ce7741-30c3-4891-a481-0f84f99d4e9f
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -214,7 +472,6 @@ entiers plus grands que 0.
 
 ```{exec} python
 :editor: 861f4829-841e-48f7-8597-91d4153f3cde
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -260,7 +517,6 @@ entiers plus grands que 0.
 
 ```{exec} python
 :editor: 165c348a-10cd-4161-8ff4-d95acfbf7e25
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -288,7 +544,6 @@ affiche les 10 premiers multiples de ce nombre.
 
 ```{exec} python
 :editor: f935054b-3ed6-4a42-9e73-e6330a770f1d
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -313,7 +568,6 @@ for i in range(1, 11):
 
 ```{exec} python
 :editor: c0a8317f-b8d9-465b-85f6-2865f32d4d6e
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -342,7 +596,6 @@ explicitement:
 
     ```{exec} python
     :editor: f281c8dd-259a-431c-8a7b-f72732aee8db
-    # Écrivez le programme ici
     ```
 
     ````{solution}
@@ -367,7 +620,6 @@ explicitement:
 
     ```{exec} python
     :editor: 6d671b57-eff1-474e-8fed-4f8ddbb5595d
-    # Écrivez le programme ici
     ```
 
     ````{solution}
@@ -406,7 +658,6 @@ Bob souhaite construire une pyramide à base carrée comme sur la photo.
 
     ```{exec} python
     :editor: e71a7353-1236-4047-8c5b-2dcd42017bfa
-    # Écrivez le programme ici
     ```
 
     ````{solution}
@@ -432,7 +683,6 @@ Bob souhaite construire une pyramide à base carrée comme sur la photo.
 
     ```{exec} python
     :editor: 277cfc59-fcf8-4667-a845-01585976347c
-    # Écrivez le programme ici
     ```
 
     ````{solution}
@@ -458,7 +708,6 @@ Bob souhaite construire une pyramide à base carrée comme sur la photo.
 
     ```{exec} python
     :editor: 6c6da905-b3ad-4971-9ac0-705facf2a1e9
-    # Écrivez le programme ici
     ```
 
     ````{solution}
@@ -492,7 +741,6 @@ d'épargne 15 000 CHF au taux de 0.5 %.
 
     ```{exec} python
     :editor: b0e0d36f-ab70-423e-bcaa-ed4c8007fad2
-    # Écrivez le programme ici
     ```
 
     ````{solution}
@@ -516,7 +764,6 @@ d'épargne 15 000 CHF au taux de 0.5 %.
 
     ```{exec} python
     :editor: eb41dc15-477c-406c-80c9-9ec9a810f924
-    # Écrivez le programme ici
     ```
 
     ````{solution}
@@ -542,7 +789,6 @@ d'épargne 15 000 CHF au taux de 0.5 %.
 
     ```{exec} python
     :editor: 5fcdfd6a-df26-4601-841b-a827f878979f
-    # Écrivez le programme ici
     ```
 
     ````{solution}
@@ -570,7 +816,6 @@ d'épargne 15 000 CHF au taux de 0.5 %.
 
     ```{exec} python
     :editor: 700fa29d-9736-4692-82b2-44ffce6c6d18
-    # Écrivez le programme ici
     ```
 
     ````{solution}

@@ -69,10 +69,7 @@ la console.
 
 ```{exec} python
 :editor: 39661323-0c23-419d-9d91-fadd12c137dc
-# Écrivez le programme ici
 ```
-
-% TODO: Validation de l'exercice par un vu, s'il est correctement réalisé
 
 ````{solution}
 ```{exec} python
@@ -151,7 +148,6 @@ réponse:
 
 ```{exec} python
 :editor: 13d4f2e9-0a6c-4ada-891e-8c61dd9ab1d2
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -322,8 +318,8 @@ print(prenom, age, taille)
     ```
     ````
 
-3.  Complétez le programme pour demander à l'utilisateur la couleur, le côté et
-    la position (coordonnées x et y) du carré.
+3.  Complétez le programme pour demander à l'utilisateur la couleur, la longueur
+    du côté et la position (coordonnées x et y) du carré.
 
     ```{exec} python
     :editor: fe81fd86-5851-48f5-9f4a-f6aa7ad7bc32
@@ -364,7 +360,6 @@ Je vois que tu habites à {afficher le lieu}.
 
 ```{exec} python
 :editor: 7bca82f8-116c-4826-9c54-4bed0bc2a8a1
-# Écrivez le programme ici
 ```
 
 ````{solution}
@@ -442,7 +437,7 @@ print("Fin du programme")
 %
 % ```{exec} python
 % :editor: 159755bc-7e41-48c4-9f88-0cc605a1929a
-% # Écrivez le programme ici
+%
 % ```
 %
 % ````{solution}
@@ -473,7 +468,6 @@ Merci, 60.2 °F équivalent à 15.666666666666668 °C
 
 ```{exec} python
 :editor: 2fabc445-fc9f-4275-a016-aec79668c153
-# Écrivez le programme ici
 ```
 
 ````{solution}

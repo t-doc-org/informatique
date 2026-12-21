@@ -1,17 +1,175 @@
 % Copyright 2025 Caroline Blank <caro@c-space.org>
 % SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
-```{metadata}
-solutions: show
-```
-
 ```{defaults} exec
 :editor-config: store: 'cloud'
 ```
 
-# Révisions
+# Révisions 1
 
-## Exercice {nump}`exercice`
+## Compréhension de programmes
+
+### Exercice {nump}`exercice`
+
+Sans l'exécuter, qu'affiche ce programme si:
+
+{.lower-alpha-paren}
+1. `nombre_km = 55`?
+2. `nombre_km = 45`?
+3. `nombre_km = 50`?
+
+Ensuite, exécutez le programme pour vérifier votre réponse.
+
+```{exec} python
+:editor:
+nombre_km = ...
+if nombre_km <= 50:
+  prix_location = 100 + nombre_km * 0.5
+else:
+   prix_location = 100 + nombre_km * 0.4
+print(nombre_km, prix_location)
+```
+
+```{solution}
+{.lower-alpha-paren}
+1. 55 122 (passage dans le else)
+2. 45 122.5 (passage dans le if)
+3. 50 125 (passage dans le if)
+```
+
+### Exercice {nump}`exercice`
+
+Sans exécuter le programme, répondez aux questions.
+
+{.lower-alpha-paren}
+1. Quelle est la valeur stockée dans la variable `n` à la fin du programme?
+2. Qu'est-ce que le programme affiche?
+
+Ensuite, exécutez le programme pour vérifier vos réponses.
+
+```{exec} python
+:editor:
+n = 4
+for _ in range(3):
+  n = n + 5
+print(n+1)
+```
+
+```{solution}
+{.lower-alpha-paren}
+1. n = 19
+2. 20
+```
+
+### Exercice {nump}`exercice`
+
+Sans l'exécuter, qu'est-ce que le programme suivant affiche.
+
+Ensuite, exécutez le programme pour vérifier votre réponse.
+
+```{exec} python
+:editor:
+n = 6
+n *= 3
+for _ in range(4):
+  n = n + 2
+  n = n / 2
+n = n - 5
+print(n)
+```
+
+```{solution}
+-2.0
+```
+
+### Exercice {nump}`exercice`
+
+Sans exécuter le programme,
+
+{.lower-alpha-paren}
+1. Indiquez l'ordre dans lequel les instructions seront exécutées (numéros de lignes).
+2. Notez ce qui sera affiché sur la console.
+
+Ensuite, exécutez le programme pour vérifier votre réponse.
+
+```{exec} python
+:editor:
+nom = "Bob"
+age = 16
+print("Bonjour", nom, "vous avez", age + 1, "ans!")
+```
+
+```{solution}
+{.lower-alpha-paren}
+1. 1 - 2 - 3
+2. Bonjour Bob vous avez 17 ans!
+```
+
+### Exercice {nump}`exercice`
+
+Sans exécuter le programme,
+
+{.lower-alpha-paren}
+1. Indiquez l'ordre dans lequel les instructions seront exécutées.
+(numéros de lignes).
+2. Notez ce qui sera affiché sur la console.
+
+Ensuite, exécutez le programme pour vérifier votre réponse.
+
+{.lower-alpha-paren}
+3. Même question si on remplace la ligne 1 par `nombre = -8`
+4. Même question si on remplace la ligne 1 par `nombre = 0`
+
+```{exec} python
+:editor:
+nombre = 25
+if nombre < 0:
+  print("Ce nombre est nul.")
+elif nombre == 0:
+  print("Ce nombre est positif.")
+else:
+  print("Ce nombre est négatif.")
+```
+
+```{solution}
+{.lower-alpha-paren}
+1. 1 - 2 - 4 -  6 - 7
+2. Ce nombre est négatif.
+3. 1 - 2 - 3 / Ce nombre est nul.
+4. 1 - 2 - 4 - 5 / Ce nombre est positif.
+```
+
+### Exercice {nump}`exercice`
+
+Sans exécuter le programme,
+
+{.lower-alpha-paren}
+1. Indiquez l'ordre dans lequel les instructions seront exécutées.
+(numéros de lignes).
+2. Notez ce qui sera affiché sur la console.
+
+Ensuite, exécutez le programme pour vérifier votre réponse.
+
+```{exec} python
+:editor:
+n = 0
+s = 3
+for _ in range(2):
+  n += 2
+  s + 1
+print("n =", n, "et s =", s)
+```
+
+```{solution}
+{.lower-alpha-paren}
+1. 1 - 2 - 3 - 4 - 5 - 3 - 4 - 5 - 6
+2. n = 4 et s = 3
+
+```
+
+## Écriture de programmes
+
+### Exercice {nump}`exercice`
 
 Écrivez un programme qui correspond à l'algorithme suivant:
 
@@ -39,7 +197,7 @@ print("L'aire du triangle est :", aire)
 ```
 ````
 
-## Exercice {nump}`exercice`
+### Exercice {nump}`exercice`
 
 Écrivez un programme qui correspond à l'algorithme suivant:
 
@@ -62,7 +220,7 @@ print("Dans 22 ans, vous aurez:", age + 22)
 ```
 ````
 
-## Exercice {nump}`exercice`
+### Exercice {nump}`exercice`
 
 Écrivez un programme qui correspond à l'algorithme suivant:
 
@@ -89,7 +247,7 @@ else:
 ```
 ````
 
-## Exercice {nump}`exercice`
+### Exercice {nump}`exercice`
 
 Écrivez un programme qui correspond à l'algorithme suivant:
 
@@ -115,7 +273,7 @@ else:
 ```
 ````
 
-## Exercice {nump}`exercice`
+### Exercice {nump}`exercice`
 
 Écrivez un programme qui correspond à l'algorithme suivant:
 
@@ -146,7 +304,7 @@ else:
 ```
 ````
 
-## Exercice {nump}`exercice`
+### Exercice {nump}`exercice`
 
 Écrivez un programme qui correspond à l'algorithme suivant:
 
@@ -175,7 +333,7 @@ else:
 ```
 ````
 
-## Exercice {nump}`exercice`
+### Exercice {nump}`exercice`
 
 Écrivez un programme qui affiche les nombres de 5 à 43 (inclus).
 
@@ -203,7 +361,7 @@ for i in range(5, 44):
 ```
 ````
 
-## Exercice {nump}`exercice`
+### Exercice {nump}`exercice`
 
 Écrivez un programme qui affiche les nombres pairs de 0 à 30 (inclus).
 
@@ -232,73 +390,3 @@ for i in range(1, 16):
 ````
 
 
-## Exercice {nump}`exercice` (boucle while)
-
-Écrivez un programme qui correspond à l'algorithme suivant:
-
-Une boutique a initialement 200 produits en stock. Chaque jour, 40 produits sont
-vendus.
-- Affichez le nombre de produits restants chaque jour.
-- Affichez "Stock épuisé!" lorsque tous les produits ont été vendus.
-
-
-```{exec} python
-:editor: 2e37947f-c6f8-456e-915e-f8c30b3678c2
-# Écrivez le code ici...
-```
-
-````{solution}
-```{exec} python
-:linenos:
-# Initialisation du nombre de produits en stock
-produits_en_stock = 200
-
-# Tant qu'il y a des produits en stock
-while produits_en_stock > 0:
-    # Réduire le stock de 40 produits chaque jour
-    produits_en_stock -= 40
-
-    # Afficher le nombre de produits restants
-    print(produits_en_stock)
-
-# Afficher que le stock est épuisé une fois que la boucle est terminée
-print("Stock épuisé!")
-```
-````
-
-## Exercice {nump}`exercice` (boucle while)
-
-Un jeune souhaite s'acheter un nouvel ordinateur qui coûte 1000 CHF. Il peut
-mettre de côté chaque semaine 15 CHF de son argent de poche.
-
-Écrivez un programme qui correspond à l'algorithme suivant:
-
-- Initialisez une variable montant_epargne à 0 CHF.
-- Initialisez une variable versement_hebdomadaire à 15 CHF.
-- Tant que le montant_epargne est inférieur à 1000 CHF, ajoutez le versement_hebdomadaire au montant_epargne.
-- Affichez le nombre de semaines nécessaires pour atteindre l'objectif d'épargne.
-
-```{exec} python
-:editor: 15410054-aac5-472f-bf50-4a180f514719
-# Écrivez le code ici...
-```
-
-````{solution}
-```{exec} python
-:linenos:
-# Initialisation des variables
-montant_epargne = 0
-versement_hebdomadaire = 15
-nb_semaines = 0
-
-# Tant que le montant_epargne est inférieur à 1000 CHF
-while montant_epargne < 1000:
-    # ajout du versement_hebdomadaire au montant_epargne
-    montant_epargne += versement_hebdomadaire
-    # compte le nombre de semaines
-    nb_semaines += 1
-
-# Affichage du nombre de semaines nécessaires
-print(nb_semaines)
-```
-````

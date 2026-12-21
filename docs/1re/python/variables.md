@@ -232,6 +232,54 @@ permettent de connaître à chaque ligne, la valeur des variables.
 
 ### Exercice {num2}`exercice`
 
+Déterminez la valeur de chacune des variables de ce programme en créant un
+tableau d'états.
+
+```{exec} python
+:linenos:
+:when:
+x = 10
+y = 2
+z = y * x
+y = z + x
+x = y - z / 2
+z = z * 2
+y = 5
+
+# Affiche les valeurs des variables
+print(x, y, z)
+```
+
+`````{solution}
+````{list-grid} 1fr min-content
+- ```{exec} python
+  :linenos:
+  x = 10
+  y = 2
+  z = y * x
+  y = z + x
+  x = y - z / 2
+  z = z * 2
+  y = 5
+
+  # Affiche les valeurs des variables
+  print(x, y, z)
+  ```
+- | ligne | x  | y  | z  |
+  |:-----:| :-:| :-:| :-:|
+  | 1 | 10 | ?  | ?  |
+  | 2 | 10 | 2  | ?  |
+  | 3 | 10 | 2  | 20 |
+  | 4 | 10 | 30 | 20 |
+  | 5 | 20 | 30 | 20 |
+  | 6 | 20 | 30 | 40 |
+  | 7 | 20 | 5  | 40 |
+````
+`````
+
+
+### Exercice {num2}`exercice`
+
 La fonction `rectangle(position_x, position_y, largeur, hauteur, couleur)`
 est une fonction qui permet de dessiner un rectangle avec les propriétés
 données entre parenthèses.
@@ -770,104 +818,6 @@ cercle(centre_x, centre_y, rayon, couleur)
     ```
 ````
 
-
-### Exercice {num2}`exercice`
-
-Déterminez la valeur de chacune des variables de ce programme en créant un
-tableau d'états.
-
-```{exec} python
-:linenos:
-:when:
-x = 10
-y = 2
-z = y * x
-y = z + x
-x = y - z / 2
-z = z * 2
-y = 5
-
-# Affiche les valeurs des variables
-print(x, y, z)
-```
-
-`````{solution}
-````{list-grid} 1fr min-content
-- ```{exec} python
-  :linenos:
-  x = 10
-  y = 2
-  z = y * x
-  y = z + x
-  x = y - z / 2
-  z = z * 2
-  y = 5
-
-  # Affiche les valeurs des variables
-  print(x, y, z)
-  ```
-- | ligne | x  | y  | z  |
-  |:-----:| :-:| :-:| :-:|
-  | 1 | 10 | ?  | ?  |
-  | 2 | 10 | 2  | ?  |
-  | 3 | 10 | 2  | 20 |
-  | 4 | 10 | 30 | 20 |
-  | 5 | 20 | 30 | 20 |
-  | 6 | 20 | 30 | 40 |
-  | 7 | 20 | 5  | 40 |
-````
-`````
-
-### Exercice {num2}`exercice`
-
-Déterminez la valeur de chacune des variables de ce programme en créant un
-tableau d'états.
-
-```{exec} python
-:linenos:
-:when:
-nombre_habitants = 150 + 25 * 2
-cout = 100
-prix = nombre_habitants * cout
-cout = cout / 2
-nombre_habitants = nombre_habitants - 100
-prix = prix + nombre_habitants * cout
-nombre_habitants = 400
-prix = prix + nombre_habitants * cout
-
-# Affiche les valeurs des variables
-print(nombre_habitants, cout, prix)
-```
-
-````{solution}
-```{exec} python
-:linenos:
-nombre_habitants = 150 + 25 * 2
-cout = 100
-prix = nombre_habitants * cout
-cout = cout / 2
-nombre_habitants = nombre_habitants - 100
-prix = prix + nombre_habitants * cout
-nombre_habitants = 400
-prix = prix + nombre_habitants * cout
-
-# Affiche les valeurs des variables
-print(nombre_habitants, cout, prix)
-```
-
-| ligne | nombre_habitants  | cout  | prix  |
-|:-----:| :--| :--| :--|
-| 1 | 200 |  ? | ?  |
-| 2 | 200 | 100  | ? |
-| 3 | 200 | 100  | 20000 |
-| 4 | 200 | 50 | 20000 |
-| 5 | 100 | 50 | 20000 |
-| 6 | 100 | 50 | 25000 |
-| 7 | 400 | 50  | 25000 |
-| 8 | 400 | 50  | 45000 |
-
-````
-
 ### Exercice {num2}`exercice`
 
 Complétez le programme ci-dessous de manière à ce qu'il calcule la moyenne des
@@ -922,7 +872,7 @@ valeur `2849.55`
 
 ```{exec} python
 :editor: ac388a32-91a1-438e-b082-71550202565c
-# Écrivez le programme ici
+# Complétez le programme ici
 
 # Affiche le volume
 print(volume)
