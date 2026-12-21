@@ -641,7 +641,6 @@ Afficher "Merci"
 
 ```{exec} python
 :editor: d8324808-567b-4ff5-84a3-7968443ba125
-:reset: show
 # Complétez le programme
 n = int(input("Entrer un nombre strictement positif: "))
 print("Le nombre doit être strictement positif!")

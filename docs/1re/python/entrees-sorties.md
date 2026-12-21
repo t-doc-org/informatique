@@ -174,7 +174,6 @@ print("Le reste de la division de 345 par 37 est ", 345 % 37)
 
     ```{exec} python
     :editor: 04e50d20-dbc2-4f09-b8dd-8135adaf9406
-    :reset: show
     :name: achats
     prix_livre = 9.30
     prix_jeu = 59

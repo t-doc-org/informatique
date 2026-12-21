@@ -53,7 +53,6 @@ Modifiez la couleur du menu, du texte, etc.
 
 ```{exec} html
 :editor: 775b3aa8-74b0-4ac9-9233-3c9779c4dac5
-:reset: hide
 :after: barre-navigation
 :when: load click
 :style: height: 30rem;
@@ -154,7 +153,6 @@ Modifiez la couleur du menu, du texte, etc.
 
 ```{exec} html
 :editor: f027de1b-d4ad-442f-9c13-f3d3494c802b
-:reset: hide
 :name: barre-navigation
 :when:
 <style>

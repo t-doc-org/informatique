@@ -213,7 +213,6 @@ display.show(img)
 ```{exec} micropython
 :after: microbit-reset
 :editor: c925f708-dd7c-4747-bba8-3c535d9d02e6
-:reset: hide
 from microbit import *
 
 # Écrivez le programme ici
@@ -313,7 +312,6 @@ maximale et les LED des quatre coins avec une valeur intermédiaire.
 ```{exec} micropython
 :after: microbit-reset
 :editor: 830d1f74-9ab6-42de-b50f-ce0a4c974112
-:reset: hide
 from microbit import *
 
 # Écrivez le programme ici

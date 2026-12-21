@@ -141,7 +141,6 @@ Au moyen du CSS, modifiez les éléments suivants:
 :editor: 76fa6122-75cd-449c-a539-d4141d082c56
 :after: selecteur-type
 :when: load click
-:reset: hide
 <style>
 /*  Écrivez le CSS ici */
 </style>
@@ -152,7 +151,6 @@ Au moyen du CSS, modifiez les éléments suivants:
 :editor:
 :after: selecteur-type
 :when: load click
-:reset: hide
 <style>
 h1 {
   color: blue;
@@ -252,7 +250,6 @@ En ajoutant des identifiants dans le HTML, modifiez les éléments pour que:
 
 ```{exec} html
 :editor: 7abfb302-7e87-4061-85ba-7ccf0a2ad1b1
-:reset: hide
 :after: selecteur-id
 :when: load click
 :style: height: 30rem;
@@ -639,7 +636,6 @@ En ajoutant des classes dans le HTML, modifiez les éléments suivants:
 
 ```{exec} html
 :editor: 4b0c4093-3e13-461a-9bdd-426319a4344e
-:reset: hide
 :after: selecteur-classe
 :when: load click
 :style: height: 30rem;

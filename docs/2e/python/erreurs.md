@@ -101,7 +101,6 @@ Les programmes suivants contiennent tous une erreur.
 
 1.  ```{exec} python
     :editor: 70746cc6-1686-423d-8665-570905cfc918
-    :reset: show
     longueur = float(input("Entrez la longueur du rectangle:"))
     aire = longueur * largeur
     print(aire)
@@ -109,7 +108,6 @@ Les programmes suivants contiennent tous une erreur.
 
 2.  ```{exec} python
     :editor: bba5d2de-9a45-4200-bdd2-802d9ac2a449
-    :reset: show
     n = 0
     while n < 10:
     print(n)
@@ -118,7 +116,6 @@ Les programmes suivants contiennent tous une erreur.
 
 3.  ```{exec} python
     :editor: dc86de5e-ba35-4f9d-ba0e-c98a0520d8d4
-    :reset: show
     a = 12
     b = a / 4
     b -= 3
@@ -129,7 +126,6 @@ Les programmes suivants contiennent tous une erreur.
 
 4.  ```{exec} python
     :editor: 6c00a493-81ee-4ff5-854b-d7d844238e6d
-    :reset: show
     i = 0
     while i < 4
       print(i)

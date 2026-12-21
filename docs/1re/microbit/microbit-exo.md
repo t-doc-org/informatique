@@ -35,7 +35,6 @@ Dans le programme ci-dessous le premier pixel de la première ligne est allumé.
 ```{exec} micropython
 :after: microbit-reset
 :editor: 84d579d6-d427-4edf-817d-e2c7a0eb237b
-:reset: hide
 from microbit import *
 
 # coordonnées du pixel
@@ -83,7 +82,6 @@ for _ in range(5):
 ```{exec} micropython
 :after: microbit-reset
 :editor: 7c6de191-9dc8-486b-b1c1-5cb7e1549ff1
-:reset: hide
 from microbit import *
 
 # Écrivez le programme ici
@@ -123,7 +121,6 @@ while True:
 ```{exec} micropython
 :after: microbit-reset
 :editor: 41b8a48d-bf5a-4ba8-96f8-7cd5dd84a7b6
-:reset: hide
 from microbit import *
 
 # Écrivez le programme ici
@@ -169,7 +166,6 @@ renvoie `True` si le micro:bit a été secoué.
 ```{exec} micropython
 :after: microbit-reset
 :editor: 1f26bdb4-c78d-41ed-9a30-1f56b3c9a340
-:reset: hide
 from microbit import *
 
 # Écrivez le programme ici
@@ -221,7 +217,6 @@ from microbit import *
 ```{exec} micropython
 :after: microbit-reset
 :editor: 1eb13c044-deed-4951-a000-92c09b171f31
-:reset: hide
 from microbit import *
 
 # Écrivez le programme ici
@@ -273,7 +268,6 @@ démarrage du micro:bit.
 ```{exec} micropython
 :after: microbit-reset
 :editor: 9ebc49b0-40b5-47ab-a8c5-e3d2bb638a22
-:reset: hide
 from microbit import *
 
 # Écrivez le programme ici
