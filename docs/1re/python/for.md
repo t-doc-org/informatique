@@ -177,11 +177,11 @@ print("Au revoir!")
     x = 50
     y = 50
     largeur = 50
-    longueur = 100
+    hauteur = 100
     couleur = "green"
 
     for _ in range(3):
-      rectangle(x, y, largeur, longueur, couleur)
+      rectangle(x, y, largeur, hauteur, couleur)
 
     ```
     `````{quiz}
@@ -201,11 +201,11 @@ print("Au revoir!")
       x = 50
       y = 50
       largeur = 50
-      longueur = 100
+      hauteur = 100
       couleur = "green"
 
       for _ in range(3):
-        rectangle(x, y, largeur, longueur, couleur)
+        rectangle(x, y, largeur, hauteur, couleur)
         x += 150
       ```
     - ```{exec} python
@@ -216,11 +216,11 @@ print("Au revoir!")
       x = 50
       y = 50
       largeur = 50
-      longueur = 100
+      hauteur = 100
       couleur = "green"
 
       for _ in range(3):
-        rectangle(x, y, largeur, longueur, couleur)
+        rectangle(x, y, largeur, hauteur, couleur)
         y += 100
       ```
     - ```{exec} python
@@ -231,11 +231,11 @@ print("Au revoir!")
       x = 50
       y = 50
       largeur = 50
-      longueur = 100
+      hauteur = 100
       couleur = "green"
 
       for _ in range(3):
-        rectangle(x, y, largeur, longueur, couleur)
+        rectangle(x, y, largeur, hauteur, couleur)
         x += 150
         y += 100
       ```
@@ -251,11 +251,11 @@ print("Au revoir!")
     x = 200
     y = 50
     largeur = 50
-    longueur = 100
+    hauteur = 100
     couleur = "blue"
 
     for _ in range(2):
-      rectangle(x, y, largeur, longueur, couleur)
+      rectangle(x, y, largeur, hauteur, couleur)
       x += 80
 
     ```
@@ -276,11 +276,11 @@ print("Au revoir!")
       x = 200
       y = 50
       largeur = 50
-      longueur = 100
+      hauteur = 100
       couleur = "blue"
 
       for _ in range(2):
-        rectangle(x, y, largeur, longueur, couleur)
+        rectangle(x, y, largeur, hauteur, couleur)
         x -= 80
       ```
     - ```{exec} python
@@ -291,11 +291,11 @@ print("Au revoir!")
       x = 200
       y = 50
       largeur = 50
-      longueur = 100
+      hauteur = 100
       couleur = "blue"
 
       for _ in range(2):
-        rectangle(x, y, largeur, longueur, couleur)
+        rectangle(x, y, largeur, hauteur, couleur)
         y += 120
       ```
     - ```{exec} python
@@ -306,11 +306,11 @@ print("Au revoir!")
       x = 200
       y = 50
       largeur = 50
-      longueur = 100
+      hauteur = 100
       couleur = "blue"
 
       for _ in range(2):
-        rectangle(x, y, largeur, longueur, couleur)
+        rectangle(x, y, largeur, hauteur, couleur)
         x += 80
         y += 80
       ```
@@ -389,8 +389,13 @@ print("Au revoir!")
     ````
     `````
 
+```{important}
+La boucle `for` fait plus que juste répéter x fois un bloc d'instructions, elle
+permet de parcourir un objet itérable (liste, ensemble, chaine de caractères).
+Vous l'utiliserez en 2<sup>e</sup> année, lorsque vous traiterez les listes.
+```
 
-## Utilisation de la variable de la boucle for
+<!-- ## Utilisation de la variable de la boucle for
 
 La boucle `for` fait plus que juste répéter x fois un bloc d'instructions: pour
 chaque itération (passage dans la boucle), la variable (dans l'exemple ci-dessous
@@ -840,4 +845,4 @@ d'épargne 15 000 CHF au taux de 0.5 %.
     ```
     ````
 
-
+ -->

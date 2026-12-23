@@ -159,8 +159,81 @@ print(y, x)
 2. Ordre d'exécution de lignes: 1-2-4-5-8
 ````
 
-## Question {nump}`question`{points}`16`
+## Question {nump}`question`{points}`4`
 
-Partie **écriture de programmes** faite sur Exam.net:
+Écrivez un programme qui demande à l'utilisateur combien il souhaite acheter de
+de mangas dont le prix à l'unité est de 9 francs 60. Ensuite, le programme
+calcule et affiche le prix.
 
-Ex 1 (5 pts), Ex 2 (5 pts), Ex 3 (6 pts), Bonus (2 pts)
+L'algorithme est le suivant:
+```{code-block} text
+Initialiser la variable prix à 9 francs 60
+Demander à l'utilisateur: Combien de mangas souhaites-tu acheter?
+Calculer le prix_total
+Afficher le prix_total
+```
+
+L'affichage sera le suivant:
+```{code-block} text
+Combien de mangas souhaites-tu acheter? 3
+Pour 4 mangas, le prix sera de 38.4 CHF.
+```
+
+````{solution}
+```{exec} python
+:editor:
+prix = 9.6
+nb_mangas = int(input("Combien de mangas souhaites-tu acheter?"))
+prix_total = prix * nb_mangas
+print("Pour", nb_mangas, "mangas, le prix sera de ", prix_total, "CHF.")
+```
+````
+
+## Question {nump}`question`{points}`5`
+
+Un zoo pratique les tarifs suivants:
+- Les enfants jusqu'à 16 ans révolus et les retraités à partir de 65 ans payent
+  15 francs.
+- Les jeunes entre 16 et 20 ans payent 22 francs.
+- Les adultes à partir de 21 ans payent 28 francs.
+
+Écrivez un programme qui demande son âge à l'utilisateur et affiche le prix à
+payer.
+
+````{solution}
+```{exec} python
+:editor:
+age = int(input("Quel est votre âge?"))
+if age < 16 or age >= 65:
+  prix = 15
+elif age <= 20:
+  prix = 22
+else:
+  prix = 28
+print("Vous devez payer", prix, "CHF.")
+```
+````
+
+## Question {nump}`question`{points}`5`
+
+Écrivez un programme qui affiche le texte suivant sans répétitions.
+
+```{exec} python
+:after: ex1
+:when: load
+:class: hidden
+```
+
+````{solution}
+```{exec} python
+:name: ex1
+:editor:
+print("Mon réveil sonne à 7h00 et je décide d'être un adulte responsable.")
+for _ in range(4):
+  print("Je clique sur Répéter dans 10 minutes.")
+  print("Je me rendors instantanément avec la conscience tranquille.")
+print("Il est 7h40, je n'ai plus le temps de me doucher et je pars en pyjama.")
+```
+````
+
+
