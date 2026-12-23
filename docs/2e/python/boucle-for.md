@@ -43,6 +43,18 @@ la valeur d'un élément de l'ensemble range(n), c'est-à-dire l'ensemble des
 nombres entiers de 0 à n non compris $\{0; 1; 2; ...; n-1\}$. Il est donc
 possible d'utiliser la valeur de cette variable dans la boucle.
 
+```{important}
+Dans `for _ in range(nb_repetitions):`, le `_` représente une variable que nous
+pouvons appeler comme nous le souhaitons (en respectant les règles de nommage
+des variables.)
+
+Toutes ces notations sont correctes: `for _ in range(3):`,
+`for nombre in range(3):`, `for i in range(3):`.
+
+`for _ in range(3):` est utilisée seulement lorsque nous n'utilisons pas la
+valeur de la variable dans la boucle.
+```
+
 ## Exercice {num2}`exercice`
 
 Cochez la bonne réponse.

@@ -473,7 +473,8 @@ passe-t-il?
 1.  {input}`{"Jaune": true}`
     Qu'affiche le progamme suivant?
 
-    ```{code-block} python
+    ```{exec} python
+    :when:
     :linenos:
     a = 2
     if a != 2:
@@ -486,7 +487,8 @@ passe-t-il?
 2.  {input}`{"0": true, "-x+2": "Il faut remplacer x par sa valeur."}`
     Qu'affiche le progamme suivant?
 
-    ```{code-block} python
+    ```{exec} python
+    :when:
     :linenos:
     x = 2
     if x <= -1:
@@ -499,7 +501,8 @@ passe-t-il?
 3.  {input}`{"5": true, "0": "Attention à la priorité des opérations."}`
     Qu'affiche le progamme suivant?
 
-    ```{code-block} python
+    ```{exec} python
+    :when:
     :linenos:
     y =  0
     if y <= 1:
